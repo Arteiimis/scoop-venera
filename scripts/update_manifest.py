@@ -74,7 +74,8 @@ def manifest(version, digest):
             'url': f'{HOME}/releases/download/v$version/venera-lean-$version-{ASSET_SUFFIX}',
             'hash': {
                 'url': f'{HOME}/releases/download/v$version/SHA256SUMS',
-                'regex': rf'(?m)^([a-fA-F0-9]{{64}})\s+venera-lean-$version-{ASSET_SUFFIX.replace(".", r"\.")}$',
+                # No '$' anchor: the checksum asset may use CRLF line endings.
+                'regex': rf'(?m)^([a-fA-F0-9]{{64}})\s+venera-lean-$version-{ASSET_SUFFIX.replace(".", r"\.")}',
             },
         },
         'notes': [

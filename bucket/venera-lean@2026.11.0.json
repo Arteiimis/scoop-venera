@@ -26,7 +26,7 @@
         "url": "https://github.com/Arteiimis/venera-lean/releases/download/v$version/venera-lean-$version-windows-x64.zip",
         "hash": {
             "url": "https://github.com/Arteiimis/venera-lean/releases/download/v$version/SHA256SUMS",
-            "regex": "(?m)^([a-fA-F0-9]{64})\\s+venera-lean-$version-windows-x64\\.zip$"
+            "regex": "(?m)^([a-fA-F0-9]{64})\\s+venera-lean-$version-windows-x64\\.zip"
         }
     },
     "notes": [
