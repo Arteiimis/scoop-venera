@@ -1,12 +1,12 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
     "##": "Auto-generated from https://github.com/Arteiimis/venera-lean/releases by scripts/update_manifest.py",
-    "version": "2026.11.0",
+    "version": "2026.11.1",
     "description": "Comic reader. Windows build of Venera Lean, an independently maintained fork of Venera Prime.",
     "homepage": "https://github.com/Arteiimis/venera-lean",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/Arteiimis/venera-lean/releases/download/v2026.11.0/venera-lean-2026.11.0-windows-x64.zip",
-    "hash": "202e5679f85e8f2699b056c88e06161cf8d310ea4ca2834d5287f6f14135e693",
+    "url": "https://github.com/Arteiimis/venera-lean/releases/download/v2026.11.1/venera-lean-2026.11.1-windows-x64.zip",
+    "hash": "b230ca5398470aa1c0252bd52deb38b1bac4de1f8353f5636ceb4400649ebace",
     "bin": [
         [
             "venera-lean.exe",
