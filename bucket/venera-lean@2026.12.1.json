@@ -1,0 +1,37 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
+    "##": "Auto-generated from https://github.com/Arteiimis/venera-lean/releases by scripts/update_manifest.py",
+    "version": "2026.12.1",
+    "description": "Comic reader. Windows build of Venera Lean, an independently maintained fork of Venera Prime.",
+    "homepage": "https://github.com/Arteiimis/venera-lean",
+    "license": "GPL-3.0-only",
+    "url": "https://github.com/Arteiimis/venera-lean/releases/download/v2026.12.1/venera-lean-2026.12.1-windows-x64.zip",
+    "hash": "07defcb26c508b19d4115ad743b7e9ea9ee224cc1ba5856214c1bdc88a2a053d",
+    "bin": [
+        [
+            "venera-lean.exe",
+            "venera-lean"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "venera-lean.exe",
+            "Venera Lean"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/Arteiimis/venera-lean"
+    },
+    "autoupdate": {
+        "url": "https://github.com/Arteiimis/venera-lean/releases/download/v$version/venera-lean-$version-windows-x64.zip",
+        "hash": {
+            "url": "https://github.com/Arteiimis/venera-lean/releases/download/v$version/SHA256SUMS",
+            "regex": "(?m)^([a-fA-F0-9]{64})\\s+venera-lean-$version-windows-x64\\.zip"
+        }
+    },
+    "notes": [
+        "Comics and app data are not stored inside the app directory.",
+        "Data lives in %APPDATA%\\Arteiimis\\Venera Lean and is shared by every installed version, so downgrading after a newer version migrated the data can break the app. Export a backup before switching versions.",
+        "The Windows build is not code signed; SmartScreen may warn about an unknown publisher on the first launch."
+    ]
+}
